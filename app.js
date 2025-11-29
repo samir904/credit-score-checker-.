@@ -1,14 +1,14 @@
 import express from "express";
 import cors from 'cors';
-import cookieParser from 'cookie-parser';
 import morgan from 'morgan';
 import errorMiddleware from "./MIDDLEWARES/error.middleware.js";
-
+import cookieParser from "cookie-parser";
 import userRoute from './ROUTES/user.route.js'
 import applicationRoute from './ROUTES/application.route.js';  // 🔥 NEW
 import adminRoute from './ROUTES/admin.route.js';              // 🔥 NEW
 
 const app = express();
+
 
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());
